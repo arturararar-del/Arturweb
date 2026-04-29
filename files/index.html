@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <!-- Asta face site-ul sa arate bine pe telefon -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MindScreen - Monitorizare Gadgeturi</title>
+  <!-- Legam fisierul CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATIE ===== -->
+  <nav class="navbar">
+    <div class="nav-container">
+
+      <!-- Logo -->
+      <div class="nav-logo">
+        <span class="logo-icon">📱</span>
+        <span class="logo-text">MindScreen</span>
+      </div>
+
+      <!-- Buton hamburger pentru telefon (arata 3 liniute) -->
+      <button class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Linkuri navigatie -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="active">Acasa</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="sfaturi.html">Sfaturi</a></li>
+        <li><a href="statistici.html">Statistici</a></li>
+        <li><a href="#test" class="nav-cta">Test Gratuit</a></li>
+      </ul>
+
+    </div>
+  </nav>
+
+  <!-- ===== SECTIUNEA HERO (prima sectiune mare) ===== -->
+  <section class="hero">
+    <div class="container">
+
+      <!-- Textul din stanga -->
+      <div class="hero-text">
+        <div class="badge">✦ Monitorizare inteligenta</div>
+        <h1>Monitorizează <span class="highlight">dependența</span> de gadgeturi</h1>
+        <p>Analizează timpul petrecut pe telefon și îmbunătățește-ți stilul de viață. Datele tale, controlul tău.</p>
+        <div class="hero-buttons">
+          <a href="#test" class="btn-primary">Începe testul →</a>
+          <a href="#features" class="btn-secondary">Află mai mult</a>
+        </div>
+      </div>
+
+      <!-- Telefonul animat din dreapta -->
+      <div class="hero-phone">
+        <div class="phone-frame">
+          <div class="phone-screen">
+            <p class="phone-label">Timp azi</p>
+            <p class="phone-hours" id="phone-counter">0.0h</p>
+            <!-- Bare de progres pentru aplicatii -->
+            <div class="phone-bars">
+              <div class="bar-row">
+                <span>Social</span>
+                <div class="bar"><div class="bar-fill" style="width: 60%"></div></div>
+                <span>2.4h</span>
+              </div>
+              <div class="bar-row">
+                <span>Video</span>
+                <div class="bar"><div class="bar-fill" style="width: 45%"></div></div>
+                <span>1.8h</span>
+              </div>
+              <div class="bar-row">
+                <span>Jocuri</span>
+                <div class="bar"><div class="bar-fill" style="width: 22%"></div></div>
+                <span>0.9h</span>
+              </div>
+            </div>
+            <p class="phone-trend">↑ 23% față de ieri</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== STATISTICI ===== -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <p class="stat-number">1000+</p>
+          <p class="stat-label">Utilizatori activi</p>
+        </div>
+        <div class="stat-item">
+          <p class="stat-number">500+</p>
+          <p class="stat-label">Recenzii pozitive</p>
+        </div>
+        <div class="stat-item">
+          <p class="stat-number">4.8★</p>
+          <p class="stat-label">Rating mediu</p>
+        </div>
+        <div class="stat-item">
+          <p class="stat-number">100+</p>
+          <p class="stat-label">Obiective atinse</p>
+        </div>
+        <div class="stat-item">
+          <p class="stat-number">50+</p>
+          <p class="stat-label">Sfaturi adaugate</p>
+        </div>
+        <div class="stat-item">
+          <p class="stat-number">10+</p>
+          <p class="stat-label">Modele AI</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FUNCTIONALITATI ===== -->
+  <section class="features" id="features">
+    <div class="container">
+      <p class="section-tag">Funcționalități</p>
+      <h2 class="section-title">Cum îți monitorizăm utilizarea gadgeturilor</h2>
+      <p class="section-sub">Aplicăm comportamentul tău digital și oferim recomandări personalizate.</p>
+
+      <!-- Grid cu 3 coloane pe PC, 1 pe telefon -->
+      <div class="features-grid">
+
+        <div class="feature-card">
+          <div class="feature-icon">📱</div>
+          <h3>Timp zilnic pe telefon</h3>
+          <p>Urmărește exact câte ore petreci pe ecran, defalcat pe aplicații și categorii.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🔔</div>
+          <h3>Număr de notificări</h3>
+          <p>Câte notificări primești zilnic și cum îți afectează concentrarea.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🧠</div>
+          <h3>Impact asupra somnului</h3>
+          <p>Corelarea utilizării serale cu calitatea somnului tău.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🎯</div>
+          <h3>Nivel de concentrare</h3>
+          <p>Evaluează cât de des îți întrerupi activitățile pentru telefon.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">📊</div>
+          <h3>Statistici săptămânale</h3>
+          <p>Rapoarte detaliate cu tendințe și progres față de obiective.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3>Obiective personalizate</h3>
+          <p>Setează limite de timp și primești alerte când te apropiezi de prag.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TEST DEPENDENTA ===== -->
+  <section class="test-section" id="test">
+    <div class="container">
+      <p class="section-tag">Test gratuit</p>
+      <h2 class="section-title">Verifică dacă ești dependent de telefon</h2>
+      <p class="section-sub">Răspunde sincer la 8 întrebări și află în ce categorie te încadrezi.</p>
+
+      <div class="test-box">
+
+        <!-- Bara de progres a testului -->
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+
+        <!-- Zona unde apar intrebarile -->
+        <div id="test-questions">
+          <p class="question-num" id="q-num">Întrebarea 1 din 8</p>
+          <p class="question-text" id="q-text"></p>
+          <div class="answers-list" id="answers-list"></div>
+          <!-- Butonul Continua, ascuns la inceput -->
+          <button class="btn-next" id="btn-next" onclick="nextQuestion()">Continuă →</button>
+        </div>
+
+        <!-- Zona cu rezultatul, ascunsa la inceput -->
+        <div id="test-result" class="result-box"></div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RECENZII ===== -->
+  <section class="reviews-section" id="reviews">
+    <div class="container">
+      <p class="section-tag">Recenzii</p>
+      <h2 class="section-title">Ce spun utilizatorii nostri</h2>
+      <p class="section-sub">Mii de oameni și-au schimbat relația cu tehnologia prin MindScreen.</p>
+
+      <div class="reviews-grid">
+
+        <div class="review-card">
+          <p class="stars">★★★★★</p>
+          <p class="review-text">"Am redus timpul pe telefon de la 8 la 3 ore pe zi în doar două săptămâni!"</p>
+          <div class="reviewer">
+            <div class="avatar">AM</div>
+            <div>
+              <p class="reviewer-name">Andrei M.</p>
+              <p class="reviewer-role">Student, Chișinău</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <p class="stars">★★★★★</p>
+          <p class="review-text">"Ca psiholog, recomand MindScreen pacienților cu anxietate legată de social media."</p>
+          <div class="reviewer">
+            <div class="avatar">DR</div>
+            <div>
+              <p class="reviewer-name">Dr. Elena R.</p>
+              <p class="reviewer-role">Psiholog clinician, MD</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <p class="stars">★★★★☆</p>
+          <p class="review-text">"Testul de dependență m-a surprins. Nu realizasem cât de des verific telefonul."</p>
+          <div class="reviewer">
+            <div class="avatar">MC</div>
+            <div>
+              <p class="reviewer-name">Maria C.</p>
+              <p class="reviewer-role">Manager, Chișinău</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <p class="section-tag">Zona de suport</p>
+      <h2 class="section-title">Programați o consultație</h2>
+      <p class="section-sub">Vorbim despre utilizarea gadgeturilor și cum poți consuma tehnologia mai sănătos.</p>
+
+      <div class="contact-grid">
+
+        <!-- Formularul -->
+        <div class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Nume</label>
+              <input type="text" placeholder="Ion Popescu">
+            </div>
+            <div class="form-group">
+              <label>Prenume</label>
+              <input type="text" placeholder="Maria">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="email@exemplu.md">
+          </div>
+          <div class="form-group">
+            <label>Mesaj</label>
+            <textarea placeholder="Descrie situația ta..."></textarea>
+          </div>
+          <!-- onclick cheama functia din script.js -->
+          <button class="btn-primary full-width" onclick="submitForm()">Trimite mesajul</button>
+        </div>
+
+        <!-- Informatii contact -->
+        <div class="contact-info">
+          <h3>De ce să ne contactezi?</h3>
+          <p>Echipa noastră te poate ajuta să înțelegi tiparele tale digitale și să creezi un plan personalizat.</p>
+          <div class="info-item">
+            <span class="info-icon">📧</span>
+            <span>contact@mindscreen.md</span>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">📞</span>
+            <span>+373 60 000 000</span>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">📍</span>
+            <span>Chișinău, Moldova</span>
+          </div>
+          <!-- Casuta promotionala -->
+          <div class="promo-box">
+            <p class="promo-title">Prima consultație — gratuită</p>
+            <p class="promo-text">Discutăm 30 de minute gratuit pentru a înțelege situația ta.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <span class="logo-icon">📱</span>
+          <span class="logo-text">MindScreen</span>
+          <p class="footer-tagline">Trăiește o viață. Scrie-ți-o viata.</p>
+        </div>
+        <!-- Linkuri rapide -->
+        <div class="footer-links">
+          <a href="blog.html">Blog</a>
+          <a href="sfaturi.html">Sfaturi</a>
+          <a href="statistici.html">Statistici</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <p class="footer-copy">© 2025 MindScreen. Toate drepturile rezervate.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Notificarea de succes (apare cand trimiti formularul) -->
+  <div class="toast" id="toast">✓ Mesajul a fost trimis! Te contactăm în curând.</div>
+
+  <!-- Legam fisierul JavaScript — INTOTDEAUNA la final, dupa HTML -->
+  <script src="script.js"></script>
+
+</body>
+</html>

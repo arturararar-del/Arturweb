@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Statistici - MindScreen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATIE ===== -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-icon">📱</span>
+        <span class="logo-text">MindScreen</span>
+      </div>
+      <button class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Acasa</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="sfaturi.html">Sfaturi</a></li>
+        <li><a href="statistici.html" class="active">Statistici</a></li>
+        <li><a href="index.html#test" class="nav-cta">Test Gratuit</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HEADER PAGINA ===== -->
+  <section class="page-header">
+    <div class="container">
+      <p class="section-tag">Date globale</p>
+      <h1>Statistici despre dependenta de telefon</h1>
+      <p>Cifre reale din studii globale care arata cat de raspandita este aceasta problema.</p>
+    </div>
+  </section>
+
+  <!-- ===== NUMERE MARI ===== -->
+  <section class="big-numbers">
+    <div class="container">
+      <div class="big-numbers-grid">
+
+        <div class="big-number-card">
+          <p class="big-num">6h 37min</p>
+          <p class="big-num-label">Timp mediu zilnic pe ecran în 2024 (global)</p>
+          <p class="big-num-source">Sursa: DataReportal 2024</p>
+        </div>
+
+        <div class="big-number-card">
+          <p class="big-num" style="color: #ef4444;">72%</p>
+          <p class="big-num-label">Din adulți verifică telefonul în primele 5 minute de dimineată</p>
+          <p class="big-num-source">Sursa: Deloitte Global Survey</p>
+        </div>
+
+        <div class="big-number-card">
+          <p class="big-num" style="color: #f97316;">58x</p>
+          <p class="big-num-label">De câte ori verifică în medie un adult telefonul pe zi</p>
+          <p class="big-num-source">Sursa: Asurion Research</p>
+        </div>
+
+        <div class="big-number-card">
+          <p class="big-num" style="color: #eab308;">47 min</p>
+          <p class="big-num-label">Timp pierdut per zi din cauza distrageri digitale la muncă</p>
+          <p class="big-num-source">Sursa: UC Irvine Study</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GRAFICE VIZUALE ===== -->
+  <section class="charts-section">
+    <div class="container">
+
+      <h2 class="section-title">Utilizarea pe categorii de vârstă</h2>
+      <p class="section-sub">Cine stă cel mai mult pe telefon? Datele te-ar putea surprinde.</p>
+
+      <!-- Grafic bara (facut din CSS, fara librarii externe) -->
+      <div class="bar-chart">
+
+        <div class="chart-row">
+          <span class="chart-label">13-17 ani</span>
+          <div class="chart-bar-wrap">
+            <div class="chart-bar" data-width="90" style="width: 0%">
+              <span class="chart-value">8h 39min</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="chart-row">
+          <span class="chart-label">18-24 ani</span>
+          <div class="chart-bar-wrap">
+            <div class="chart-bar" data-width="78" style="width: 0%">
+              <span class="chart-value">7h 22min</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="chart-row">
+          <span class="chart-label">25-34 ani</span>
+          <div class="chart-bar-wrap">
+            <div class="chart-bar chart-bar-2" data-width="65" style="width: 0%">
+              <span class="chart-value">6h 05min</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="chart-row">
+          <span class="chart-label">35-44 ani</span>
+          <div class="chart-bar-wrap">
+            <div class="chart-bar chart-bar-2" data-width="52" style="width: 0%">
+              <span class="chart-value">4h 55min</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="chart-row">
+          <span class="chart-label">45-54 ani</span>
+          <div class="chart-bar-wrap">
+            <div class="chart-bar chart-bar-3" data-width="38" style="width: 0%">
+              <span class="chart-value">3h 35min</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="chart-row">
+          <span class="chart-label">55+ ani</span>
+          <div class="chart-bar-wrap">
+            <div class="chart-bar chart-bar-3" data-width="25" style="width: 0%">
+              <span class="chart-value">2h 20min</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== EFECTE SANATATE ===== -->
+  <section class="health-section">
+    <div class="container">
+
+      <h2 class="section-title">Efectele asupra sănătății</h2>
+      <p class="section-sub">Ce spun studiile despre utilizarea excesivă a telefoanelor mobile.</p>
+
+      <div class="health-grid">
+
+        <div class="health-card health-bad">
+          <div class="health-icon">😴</div>
+          <h3>Probleme cu somnul</h3>
+          <p class="health-stat">67% din utilizatori</p>
+          <p>Cei care folosesc telefonul după ora 21:00 raportează somn de calitate mai slabă și adorm cu 30 de minute mai târziu.</p>
+        </div>
+
+        <div class="health-card health-bad">
+          <div class="health-icon">😟</div>
+          <h3>Anxietate și depresie</h3>
+          <p class="health-stat">43% din adolescenți</p>
+          <p>Studiile leagă utilizarea rețelelor sociale mai mult de 3 ore/zi cu rate crescute de anxietate la tineri.</p>
+        </div>
+
+        <div class="health-card health-bad">
+          <div class="health-icon">👁️</div>
+          <h3>Oboseala oculara</h3>
+          <p class="health-stat">59% din adulți</p>
+          <p>Sindromul viziunii pe calculator — ochi uscați, vedere încetoșată, dureri de cap — afectează majority utilizatorilor.</p>
+        </div>
+
+        <div class="health-card health-good">
+          <div class="health-icon">✅</div>
+          <h3>Cu limite digitale</h3>
+          <p class="health-stat">Reducere cu 40%</p>
+          <p>Utilizatorii care limitează screen time la sub 2 ore/zi raportează o reducere semnificativă a simptomelor de anxietate.</p>
+        </div>
+
+        <div class="health-card health-good">
+          <div class="health-icon">✅</div>
+          <h3>Digital detox săptămânal</h3>
+          <p class="health-stat">+25% energie</p>
+          <p>O zi fara telefon pe saptamana este asociata cu energie mai mare, concentrare mai buna si relatii interpersonale imbunatatite.</p>
+        </div>
+
+        <div class="health-card health-good">
+          <div class="health-icon">✅</div>
+          <h3>Aplicatii de monitorizare</h3>
+          <p class="health-stat">-1h 45min/zi</p>
+          <p>Utilizatorii care monitorizează activ screen time cu aplicații dedicate reduc în medie cu 1h 45min utilizarea zilnică.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ROMANIA ===== -->
+  <section class="romania-section">
+    <div class="container">
+      <div class="romania-box">
+        <div class="romania-text">
+          <h2>Situatia din Moldova</h2>
+          <p>Moldovenii stau în medie <strong>5h 42min</strong> pe telefon pe zi — peste media europeana de 4h 30min.</p>
+          <ul class="romania-list">
+            <li>📱 78% din tineri din Moldova verifică telefonul imediat dupa ce se trezesc</li>
+            <li>📱 Aplicațiile de social media consumă 42% din total screen time</li>
+            <li>📱 Moldova are una din cele mai ridicate rate de utilizare a social media din regiune</li>
+            <li>📱 Doar 9% din moldoveni au incercat un digital detox</li>
+          </ul>
+          <a href="index.html#test" class="btn-primary">Fă testul tău →</a>
+        </div>
+        <div class="romania-visual">
+          <!-- Cerc vizual cu procentaj -->
+          <div class="donut-chart" id="donut-chart">
+            <div class="donut-center">
+              <span class="donut-num">78%</span>
+              <span class="donut-label">verifică dimineata</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <span class="logo-icon">📱</span>
+          <span class="logo-text">MindScreen</span>
+          <p class="footer-tagline">Trăiește o viață. Scrie-ți-o viata.</p>
+        </div>
+        <div class="footer-links">
+          <a href="blog.html">Blog</a>
+          <a href="sfaturi.html">Sfaturi</a>
+          <a href="statistici.html">Statistici</a>
+          <a href="index.html#contact">Contact</a>
+        </div>
+        <p class="footer-copy">© 2025 MindScreen. Toate drepturile rezervate.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast">✓ Succes!</div>
+  <script src="script.js"></script>
+
+</body>
+</html>
